@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Document Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <aside class="sidebar">
+            <div class="logo">
+                <span>✦</span>
+                <h2>AI Document</h2>
+            </div>
+
+            <p class="menu-title">MENÚ PRINCIPAL</p>
+
+            <nav>
+                <a href="#" class="active">▦ Inicio</a>
+                <a href="#documento">▤ Documentos</a>
+                <a href="#resumen">✧ Resúmenes</a>
+                <a href="#preguntas">☏ Preguntas IA</a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <span>AI Document Analyzer</span>
+                <small>Versión 1.0</small>
+            </div>
+        </aside>
+
+        <main class="main-content">
+
+            <header class="topbar">
+                <div>
+                    <h1>Analizador Inteligente</h1>
+                    <p>Analiza tus documentos con Inteligencia Artificial</p>
+                </div>
+
+                <div class="status">
+                    <span></span> Sistema disponible
+                </div>
+            </header>
+
+            <section class="welcome">
+                <h2>¡Bienvenido a AI Document Analyzer!</h2>
+                <p>
+                    Sube un documento o pega tu texto para comenzar
+                    a analizarlo con inteligencia artificial.
+                </p>
+            </section>
+
+            <section class="workspace" id="documento">
+
+                <div class="panel">
+                    <h3>📂 Cargar documento</h3>
+                    <p>Admite archivos PDF, Word y TXT.</p>
+
+                    <label for="archivo" class="upload-area">
+                        <span>☁️</span>
+                        <strong>Selecciona un documento</strong>
+                        <small>PDF, DOCX o TXT</small>
+                    </label>
+
+                    <input
+                        type="file"
+                        id="archivo"
+                        accept=".pdf,.docx,.txt"
+                        hidden
+                    >
+
+                    <p id="nombreArchivo">Ningún archivo seleccionado</p>
+                </div>
+
+                <div class="panel">
+                    <h3>📝 Pegar texto</h3>
+                    <p>También puedes copiar y pegar cualquier contenido.</p>
+
+                    <textarea
+                        id="texto"
+                        placeholder="Pega aquí el contenido que deseas analizar..."
+                    ></textarea>
+                </div>
+
+            </section>
+
+            <div class="actions">
+                <button id="btnAnalizar" class="btn-primary">
+                    ✨ Procesar documento
+                </button>
+
+                <button id="btnLimpiar" class="btn-secondary">
+                    Limpiar
+                </button>
+            </div>
+
+            <section class="panel preview" id="resultado">
+                <h3>📄 Vista previa del documento</h3>
+                <p id="estado">Aquí aparecerá el contenido extraído.</p>
+                <div id="contenido"></div>
+            </section>
+
+            <section class="results-grid">
+
+                <div class="panel" id="resumen">
+                    <h3>✨ Resumen inteligente</h3>
+                    <p>El resumen generado por IA aparecerá aquí.</p>
+                </div>
+
+                <div class="panel">
+                    <h3>🏷️ Información relevante</h3>
+                    <p>Las palabras clave aparecerán aquí.</p>
+                </div>
+
+            </section>
+
+            <section class="panel" id="preguntas">
+                <h3>💬 Pregunta sobre tu documento</h3>
+                <input
+                    type="text"
+                    id="pregunta"
+                    placeholder="Escribe una pregunta..."
+                >
+                <button class="btn-primary" disabled>
+                    Enviar pregunta
+                </button>
+                <p>La respuesta de la IA aparecerá aquí próximamente.</p>
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
